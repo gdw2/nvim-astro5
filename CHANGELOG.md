@@ -2,17 +2,36 @@
 
 ## Added
 
-- dev: make tasks for practicalli projects
-- dev: update GitHub actions via `make dependencies-update`
+- feat(practicalli): 🔧 key mapping git status for current file
+- feat(snippet): update mastodon social link in header snippets
+- build(make): 🔧 `deps-update` & `deps-upgrade` tasks
+- feat(snippets): 🔧 add Wikipedia W icon
+
+## Changed
+
+- ci(github): 👷 use practicalli zensical custom megalinter flavor
+- feat(community): 🔧 switch to `"astrocommunity.git.diffview-plus-nvim"`
+- refactor(snippets): ♻️ rename mkdocs name and prefix to zensical
+- ci(megalinter): 🔧 change lychee exclude patterns to include zensical config
+
+
+# 2026-08-05
+
+## Added
+
+- build(make): 🔧 tasks for practicalli projects
+- feat(practicalli): ✨ conventional commits plugin
+- feat(practicalli): 🔧 key mapping for conventional commits plugin
+- ci(github): 👷 latest versions of actions via `make dependencies-update`
 
 | :file                                          | :name                   | :current | :latest |
 |------------------------------------------------|-------------------------|----------|---------|
-| .github/workflows/changelog-check.yaml         | actions/checkout        | v4       | v6.0.2  |
-| .github/workflows/megalinter.yaml              | actions/checkout        | v4       | v6.0.2  |
+| .github/workflows/changelog-check.yaml         | actions/checkout        | v4       | v7      |
+| .github/workflows/megalinter.yaml              | actions/checkout        | v4       | v7      |
 |                                                | actions/upload-artifact | v4       | v7.0.1  |
-|                                                | oxsecurity/megalinter   | v8       | v9.4.0  |
-| .github/workflows/scheduled-stale-check.yaml   | actions/stale           | v9       | v10.2.0 |
-| .github/workflows/scheduled-version-check.yaml | actions/checkout        | v4       | v6.0.2  |
+|                                                | oxsecurity/megalinter   | v8       | v9.6.0  |
+| .github/workflows/scheduled-stale-check.yaml   | actions/stale           | v9       | v11     |
+| .github/workflows/scheduled-version-check.yaml | actions/checkout        | v4       | v7      |
 
 
 # 2026-04-08

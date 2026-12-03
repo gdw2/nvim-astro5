@@ -139,6 +139,15 @@ return {
       mappings = { "clojure" },
     },
   },
+  -- Conventional Commits messages
+  {
+    "zerbiniandrea/conventional-commits.nvim",
+    cmd = "ConventionalCommit",
+    opts = {},
+    keys = {
+      { "<leader>gc", "<cmd>ConventionalCommit<cr>", desc = "Conventional Commit" },
+    },
+  },
   -- ------------------------------------------
 
   -- ------------------------------------------
@@ -209,7 +218,6 @@ return {
           -- snacks file explorer
           ["<Leader>e"] = { "<cmd>lua Snacks.picker.explorer()<cr>", desc = "Snacks Explorer" },
 
-
           -- Save prompting for file name
           ["<Leader>W"] = { ":write ", desc = "Save as file" },
 
@@ -219,6 +227,7 @@ return {
 
           -- Neogit Status float
           ["<Leader>gf"] = { "<cmd>Neogit kind=floating<cr>", desc = "Git Status (floating)" },
+          ["<Leader>gnp"] = { "<cmd>Neogit cwd=%:p:h<cr>", desc = "Git Status (file repo)" },
 
           -- Toggle between src and test (Clojure pack | other-nvim)
           ["<localLeader>ts"] = { "<cmd>Other<cr>", desc = "Switch src & test" },
