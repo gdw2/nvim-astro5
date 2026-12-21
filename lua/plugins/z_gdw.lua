@@ -72,16 +72,20 @@ return {
   },
   {
     "linrongbin16/gitlinker.nvim",
-    opts = function(opts, _)
-      local utils = require "astrocore"
-      return utils.extend_tbl(opts, {
-        router = {
-          browse = {
-            ["^git%.viasat%.com"] = require("gitlinker.routers").github_browse,
-          },
+    opts = {
+      router = {
+        browse = {
+          -- GitHub Enterprise: same url structure as github.com
+          ["^git%.viasat%.com"] = "https://git.viasat.com/"
+            .. "{_A.ORG}/"
+            .. "{_A.REPO}/blob/"
+            .. "{_A.REV}/"
+            .. "{_A.FILE}?plain=1"
+            .. "#L{_A.LSTART}"
+            .. "{(_A.LEND > _A.LSTART and ('-L' .. _A.LEND) or '')}",
         },
-      })
-    end,
+      },
+    },
   },
   {
     "AstroNvim/astrocore",
